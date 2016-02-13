@@ -29,3 +29,7 @@ For example,
   }
 }
 ```
+
+## Troubleshooting
+
+If you get ``Error: Could not seed, no seed found in "./config/seed.json"``, it is likely the ``seed.json`` file is not well-formed JSON (looking for missing / additional commas, etc.).
