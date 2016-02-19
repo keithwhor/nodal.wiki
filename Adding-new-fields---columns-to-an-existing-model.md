@@ -8,4 +8,4 @@ This will create an empty migration, where you can manually add fields / columns
 
 ``this.addColumn("location", "city", "string")``
 
-See also [#168](https://github.com/keithwhor/nodal/issues/168) as a feature request to add columns via the command line
+See https://github.com/keithwhor/nodal/commit/02c80b44c128db89b685e6c1b67c4cff046db59c -- this has been added
