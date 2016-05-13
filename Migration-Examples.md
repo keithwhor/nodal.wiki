@@ -83,7 +83,8 @@ up() {
 up() {
 
       return [
-          this.addForeignKey("employees","company")
+          this.addColumn("employees","company_id","int"),
+          this.addForeignKey("employees","companies")
       ];
 
     }
@@ -91,8 +92,8 @@ up() {
     down() {
 
       return [
-          this.dropForeignKey("employees","company")
-
+          this.dropForeignKey("employees","companies"),
+          this.dropColumn("employees","company_id")
       ];
 
     }
