@@ -13,17 +13,17 @@ You can add seed data to the test db in the `config/seed.json` file.  Here's an 
       {
         "code": "abc123",
         "type": "lyft",
-        "available": true
+        "available": "true"
       },
       {
         "code": "abc124",
         "type": "lyft",
-        "available": true
+        "available": "true"
       },
       {
         "code": "abc125",
         "type": "lyft",
-        "available": true
+        "available": "true"
       }
     ]
   },
