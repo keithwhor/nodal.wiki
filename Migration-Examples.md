@@ -99,3 +99,36 @@ up() {
     }
 ```
 
+#### Adding Tables
+
+Follows the signature `this.createTable(tableName, arrayFieldData, modelName)`.
+
+```
+up() {
+
+      return [
+          this.createTable(
+                           "employees",
+                           [{
+                             "name": "name",
+                             "type": "string",
+                             "properties": {"nullable":false, "primary_key": false, "auto_increment": false}
+                            },{
+                             "name": "start_date",
+                             "type": "datetime",
+                             "properties": {}
+                           }],
+                           "Employee"
+                          )
+        ];
+
+    }
+
+down() {
+
+      return [
+        this.dropTable("employees")
+      ];
+
+    }
+```
