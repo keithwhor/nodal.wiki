@@ -1,4 +1,4 @@
-These compators may be appended to field names in query parameters in a URL or inside a query.
+These compators may be appended with a double underscore, '__', to field names in query parameters in a URL or inside a query.
 
 For example when querying
 
