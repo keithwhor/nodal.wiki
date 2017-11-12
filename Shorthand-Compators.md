@@ -1,6 +1,7 @@
 These compators may be appended to field names in query parameters in a URL or inside a `Model#where` query.
 
 For example when querying
+
     Users.query()
       .where({age__gte: 21})
       end((err, users) => {
@@ -8,6 +9,7 @@ For example when querying
       });
 
 Or in as a query parameter
+
     http://www.website.com/v1/users?phone__is_null=true
 
 The following is a breakdown of their SQL equivelants.
